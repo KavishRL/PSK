@@ -4,7 +4,6 @@ Write a simple Python program for the modulation and demodulation of PSK and QPS
 # Software required:
 Google colab
 
-# Theory:
 # PSK:
 PSK system is characterized by having a
 signal space that is one-dimensional,
@@ -158,5 +157,4 @@ plt.tight_layout()
 plt.grid(True)
 plt.show()
 ```
-# Output Waveform:
-# PSK
+
